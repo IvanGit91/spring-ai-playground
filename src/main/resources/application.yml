@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: SpringAiPlayground
+
+openai:
+  api-key: ${API_KEY}
+  model: o4-mini
+
+ollama:
+  url: http://localhost:11434
+  model: mistral # mistral, llama3.2
